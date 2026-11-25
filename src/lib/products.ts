@@ -126,7 +126,7 @@ const productCatalog: Product[] = [
     name: "MMA Triazine 40%",
     slug: "mma-triazine-40",
     sku: "VCP-IND-0002",
-    formula: "C₃H₆N₆",
+    formula: "C₆H₁₅N₃",
     casNumber: "108-74-7",
     category: "industrial",
     subcategory: "Oilfield Chemicals",
@@ -135,7 +135,7 @@ const productCatalog: Product[] = [
     description:
       "MMA Triazine 40% is a methyl-substituted triazine-based H₂S scavenger designed for applications where BTEX-free alternatives are required. It is widely used in natural gas processing and crude oil stabilisation. This formulation provides effective hydrogen sulphide removal at a moderate concentration, offering excellent cost-performance balance for continuous-injection systems. Manufactured by Vasudev Chemo Pharma, MMA Triazine 40% meets the stringent requirements of major oil and gas operators and is suitable for both onshore and offshore applications. The product is non-corrosive to common oilfield metallurgy and does not contribute to foaming in gas processing equipment.",
     appearance: "Clear to pale yellow liquid",
-    molecularWeight: "126.12 g/mol",
+    molecularWeight: "129.2 g/mol",
     hsCode: "29336990",
     specs: {
       "Active Content": "≥ 40%",

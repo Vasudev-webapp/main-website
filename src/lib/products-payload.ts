@@ -315,6 +315,18 @@ function toProduct(doc: any): Product {
     delete product.hsCode;
   }
 
+  if (product.slug === "mma-triazine-40") {
+    product.formula = "C₆H₁₅N₃";
+    product.molecularWeight = "129.2 g/mol";
+    for (const key of Object.keys(product.specs)) {
+      if (/^(molecular\s+)?formula$/i.test(key.trim())) {
+        product.specs[key] = product.formula;
+      } else if (/^molecular\s+weight(\s*\(g\/mol\))?$/i.test(key.trim())) {
+        product.specs[key] = product.molecularWeight;
+      }
+    }
+  }
+
   return product;
 }
 
