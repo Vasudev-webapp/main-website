@@ -284,9 +284,9 @@ export default function Navbar({
         hidden ? "-translate-y-full" : "translate-y-0"
       }`}
     >
-      <div className="max-w-container mx-auto flex items-center justify-between gap-2 px-6 py-4 xl:px-10 relative">
+      <div className="max-w-container mx-auto flex items-center justify-between gap-2 px-6 py-4 lg:grid lg:grid-cols-[1fr_auto_1fr] xl:px-10">
         {/* Logo */}
-        <Link href="/" className="brand-logo flex min-w-0 shrink-0 items-center gap-2 max-sm:shrink">
+        <Link href="/" className="brand-logo flex min-w-0 shrink-0 items-center gap-2 max-sm:shrink lg:justify-self-start">
           <Image
             src="https://atjtpw4vvodv5rtp.public.blob.vercel-storage.com/Vasudev/Vasudev_Chemo_Pharma_LOGO.png"
             alt=""
@@ -306,7 +306,7 @@ export default function Navbar({
         </Link>
 
         {/* Desktop Nav */}
-        <div className="hidden lg:flex items-center gap-3 xl:gap-6 absolute left-1/2 -translate-x-1/2">
+        <div className="hidden lg:flex items-center gap-3 xl:gap-6">
           {/* Home */}
           <Link
             href="/"
@@ -363,16 +363,9 @@ export default function Navbar({
         </div>
 
         {/* Header actions */}
-        <div className="hidden lg:flex items-center xl:gap-4 absolute right-6 xl:right-10">
+        <div className="hidden lg:flex items-center gap-2 justify-self-end xl:gap-4">
           <GoogleTranslate />
           <ThemeToggle isDark={isDark} onToggle={toggleTheme} />
-          <Link
-            href="/contact"
-            className="flex items-center gap-2 bg-accent hover:bg-accent-dark transition-colors text-white text-sm font-medium px-3 xl:px-6 py-3 rounded-full"
-            onMouseEnter={closeDropdown}
-          >
-            <span>Get a quote</span>
-          </Link>
         </div>
 
         {/* Mobile controls */}
@@ -418,14 +411,7 @@ export default function Navbar({
           <Link href="/contact" className="block py-3 text-sm font-medium text-primary hover:text-accent" onClick={closeMobile}>
             Contact
           </Link>
-          <div className="mt-2 flex flex-wrap items-center gap-3">
-            <Link
-              href="/contact"
-              className="inline-flex items-center gap-2 bg-accent text-white text-sm font-medium px-6 py-3 rounded-full"
-              onClick={closeMobile}
-            >
-              <span>Get a quote</span>
-            </Link>
+          <div className="mt-2">
             <ThemeToggle isDark={isDark} onToggle={toggleTheme} showLabel />
           </div>
         </div>

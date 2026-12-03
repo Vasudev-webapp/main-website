@@ -7,7 +7,7 @@ export default async function HeroSection() {
   const backgroundVideoUrl = siteImagesData.homePage?.heroSection?.backgroundVideoUrl || "/videos/herosection.mp4";
 
   return (
-    <section className="relative flex min-h-screen items-center overflow-hidden pt-28 pb-14 sm:pt-32 sm:pb-16 lg:pt-28">
+    <section className="home-hero relative flex min-h-screen items-center overflow-hidden pt-28 pb-14 sm:pt-32 sm:pb-16 lg:pt-28">
       {/* Background Video */}
       <video
         autoPlay
@@ -25,7 +25,7 @@ export default async function HeroSection() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-10 lg:gap-20 lg:items-end">
           {/* Left - Heading */}
           <div>
-            <SectionLabel>ISO 9001:2015 Certified Manufacturer</SectionLabel>
+            <SectionLabel className="home-hero-badge">ISO 9001:2015 Certified Manufacturer</SectionLabel>
             <h1 className="font-heading text-[clamp(40px,5.5vw,72px)] leading-[1] font-semibold mt-8">
               India&apos;s {" "}
               <span className="text-accent">Industrial, Specialty & Surfactant Chemicals</span>{" "}
@@ -50,7 +50,6 @@ export default async function HeroSection() {
             <ul className="mt-6 flex flex-wrap gap-2 text-sm font-medium text-primary">
               <li className="rounded-full border border-gray-200 bg-light px-3 py-1.5">15+ Chemicals</li>
               <li className="rounded-full border border-gray-200 bg-light px-3 py-1.5">10+ Countries</li>
-              <li className="rounded-full border border-gray-200 bg-light px-3 py-1.5">ISO 9001:2015 Certified</li>
             </ul>
           </div>
         </div>
