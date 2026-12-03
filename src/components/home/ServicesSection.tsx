@@ -57,6 +57,25 @@ const services = [
 export default function ServicesSection() {
   return (
     <section className="py-12 lg:py-20 bg-light">
+      <svg aria-hidden="true" focusable="false" width="0" height="0" className="absolute">
+        <defs>
+          <filter id="service-card-icon-tint" colorInterpolationFilters="sRGB">
+            {/* Red-rich pixels are the original orange details. The neutral outlines use the theme foreground. */}
+            <feColorMatrix in="SourceGraphic" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  1 0 0 0 0" />
+            <feComponentTransfer result="colored">
+              <feFuncA type="discrete" tableValues="0 1" />
+            </feComponentTransfer>
+            <feComposite in="SourceGraphic" in2="colored" operator="in" result="details" />
+            <feComposite in="SourceAlpha" in2="colored" operator="out" result="outlines" />
+            <feFlood floodColor="var(--foreground)" />
+            <feComposite in2="outlines" operator="in" />
+            <feMerge>
+              <feMergeNode in="details" />
+              <feMergeNode />
+            </feMerge>
+          </filter>
+        </defs>
+      </svg>
       <div className="max-w-container mx-auto px-6 lg:px-10">
         {/* Header */}
         <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-16">
@@ -85,6 +104,7 @@ export default function ServicesSection() {
                   alt={`${service.title} icon`}
                   width={40}
                   height={40}
+                  className="service-card-icon"
                 />
                 <Image
                   src="https://framerusercontent.com/images/xYCVyxuBws5xxo0dgYvczUqqSI.svg"

@@ -48,6 +48,7 @@ function toCompanyInfo(doc: any): CompanyInfoData {
   const phoneNumbers = mappedPhoneNumbers.length > 0
     ? mappedPhoneNumbers
     : [{ label: "Export Sales / WhatsApp", number: "+91 9898837713" }];
+  const yearsOfExperience = doc?.yearsOfExperience;
 
   return {
     companyName: doc?.companyName || "Vasudev Chemo Pharma",
@@ -57,10 +58,11 @@ function toCompanyInfo(doc: any): CompanyInfoData {
     address: doc?.address || "Plot No. H-3062, GIDC Ankleshwar - 393002, Gujarat, India",
     mapUrl: doc?.mapUrl || "https://maps.google.com/?q=Plot+No.+H-3062,+GIDC+Ankleshwar+-+393002,+Gujarat,+India",
     brochureUrl: doc?.brochureUrl || BROCHURE_URL,
+    // Update the former published count for records that still store it.
     yearsOfExperience:
-      typeof doc?.yearsOfExperience === "number" && doc.yearsOfExperience > 0
-        ? doc.yearsOfExperience
-        : 8,
+      typeof yearsOfExperience === "number" && yearsOfExperience > 0 && yearsOfExperience !== 8
+        ? yearsOfExperience
+        : 5,
     foundingYear:
       typeof doc?.foundingYear === "number" && doc.foundingYear > 1900
         ? doc.foundingYear

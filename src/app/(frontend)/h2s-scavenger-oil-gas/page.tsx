@@ -344,21 +344,21 @@ export default function H2SScavengerOilGasPage() {
                     <div className="w-10 h-10 rounded-full bg-accent flex items-center justify-center flex-shrink-0">1</div>
                     <div>
                       <h3 className="font-heading text-h5 font-semibold">Natural Gas Sweetening</h3>
-                      <p className="text-sm text-white/60 mt-2">Injected into gathering lines and pipelines to meet sales specifications and prevent pipeline corrosion.</p>
+                      <p className="foreground-in-dark text-sm text-white/60 mt-2">Injected into gathering lines and pipelines to meet sales specifications and prevent pipeline corrosion.</p>
                     </div>
                   </div>
                   <div className="flex gap-4 p-5 rounded-2xl bg-white/5 border border-white/10">
                     <div className="w-10 h-10 rounded-full bg-accent flex items-center justify-center flex-shrink-0">2</div>
                     <div>
                       <h3 className="font-heading text-h5 font-semibold">Crude Oil Stabilization</h3>
-                      <p className="text-sm text-white/60 mt-2">Used in storage tanks and tankers to scavenge H2S from the headspace, ensuring safe transport and storage.</p>
+                      <p className="foreground-in-dark text-sm text-white/60 mt-2">Used in storage tanks and tankers to scavenge H2S from the headspace, ensuring safe transport and storage.</p>
                     </div>
                   </div>
                   <div className="flex gap-4 p-5 rounded-2xl bg-white/5 border border-white/10">
                     <div className="w-10 h-10 rounded-full bg-accent flex items-center justify-center flex-shrink-0">3</div>
                     <div>
                       <h3 className="font-heading text-h5 font-semibold">Produced Water & Wastewater</h3>
-                      <p className="text-sm text-white/60 mt-2">Effective treatment of sour water to protect disposal wells and minimize atmospheric emissions.</p>
+                      <p className="foreground-in-dark text-sm text-white/60 mt-2">Effective treatment of sour water to protect disposal wells and minimize atmospheric emissions.</p>
                     </div>
                   </div>
                 </div>
@@ -481,7 +481,7 @@ export default function H2SScavengerOilGasPage() {
                     Request Product Sample
                   </Button>
                 </div>
-                <div className="mt-10 flex flex-wrap justify-center gap-8 text-white/40 text-sm font-medium uppercase tracking-widest">
+                <div className="foreground-in-dark mt-10 flex flex-wrap justify-center gap-8 text-white/40 text-sm font-medium uppercase tracking-widest">
                   <span>ISO 9001:2015</span>
                   <span>|</span>
                   <span>REACH Ready</span>

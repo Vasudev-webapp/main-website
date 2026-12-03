@@ -2,6 +2,9 @@
 
 import { useState, useEffect } from "react";
 
+const enquirySeenKey = "quick-enquiry-seen";
+let shownDuringAppSession = false;
+
 export default function QuickEnquiryModal() {
   const [isOpen, setIsOpen] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -17,6 +20,16 @@ export default function QuickEnquiryModal() {
 
   useEffect(() => {
     const timer = setTimeout(() => {
+      if (shownDuringAppSession) return;
+
+      try {
+        if (localStorage.getItem(enquirySeenKey) === "1") return;
+        localStorage.setItem(enquirySeenKey, "1");
+      } catch {
+        // Keep the in-memory flag when browser storage is unavailable.
+      }
+
+      shownDuringAppSession = true;
       setIsOpen(true);
     }, 1500);
     return () => clearTimeout(timer);
@@ -183,7 +196,7 @@ export default function QuickEnquiryModal() {
                   onChange={handleChange}
                   className={`${inputClass} resize-none ${
                     formData.requirement.trim().length > 0 && formData.requirement.trim().split(/\s+/).filter(Boolean).length < 10
-                      ? "border-red-300 focus:border-red-400 bg-red-50/30"
+                      ? "quick-enquiry-invalid border-red-300 focus:border-red-400 bg-red-50/30"
                       : ""
                   }`}
                   placeholder="Tell us what you are looking for..."

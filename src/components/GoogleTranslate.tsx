@@ -194,7 +194,7 @@ export default function GoogleTranslate() {
       {open && (
         <div className="absolute right-0 top-full mt-2 w-48 bg-white border border-gray-100 shadow-xl rounded-2xl py-2 z-50 overflow-hidden transform opacity-100 scale-100 transition-all origin-top-right">
           <div className="px-3 pb-2 mb-2 border-b border-gray-50">
-            <p className="text-[10px] font-semibold uppercase tracking-widest text-secondary/60">
+            <p className="muted-in-dark text-[10px] font-semibold uppercase tracking-widest text-secondary/60">
               Select Language
             </p>
           </div>

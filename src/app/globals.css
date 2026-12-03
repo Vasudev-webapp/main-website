@@ -6,6 +6,36 @@
   :root {
     --background: #ffffff;
     --foreground: #151515;
+    --color-primary: 60 42 152;
+    --color-secondary: 61 77 218;
+    --color-muted: 249 248 246;
+    --color-accent: 0 166 88;
+    --color-accent-dark: 0 138 72;
+    --color-light: 249 248 246;
+    --color-dark: 60 42 152;
+  }
+
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --background: #101321;
+    --foreground: #f1f3fb;
+    --color-primary: 209 196 255;
+    --color-secondary: 191 202 252;
+    --color-muted: 180 188 208;
+    --color-accent: 104 224 166;
+    --color-accent-dark: 142 237 188;
+    --color-light: 23 27 43;
+    --color-dark: 30 24 54;
+    --surface: 28 33 51;
+    --surface-hover: 37 44 65;
+    --border: #45506a;
+    --form-border: #66718e;
+    --primary-fill: 76 55 155;
+    --accent-fill: 7 115 65;
+    --accent-fill-hover: 5 100 57;
+    --error-text: #ffafb7;
+    --error-surface: 64 31 48;
+    --error-border: #85505e;
   }
 
   html {
@@ -37,6 +67,141 @@
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-mona-sans), sans-serif;
   }
+}
+
+/* Dark surfaces for legacy utilities. White text and tinted overlays retain
+   their existing colors on photos and solid brand backgrounds. */
+:root[data-theme="dark"] .bg-white {
+  background-color: rgb(var(--surface));
+}
+
+:root[data-theme="dark"] .bg-white\/80 {
+  background-color: rgb(var(--surface) / 0.8);
+}
+
+:root[data-theme="dark"] :is(.bg-white\/90, .hover\:bg-white\/90:hover) {
+  background-color: rgb(var(--surface) / 0.9);
+}
+
+:root[data-theme="dark"] :is(.bg-gray-50, .hover\:bg-gray-50:hover, .odd\:bg-gray-50:nth-child(odd)) {
+  background-color: rgb(var(--color-light));
+}
+
+:root[data-theme="dark"] .bg-gray-50\/50 {
+  background-color: rgb(var(--color-light) / 0.5);
+}
+
+:root[data-theme="dark"] :is(.bg-gray-100, .bg-gray-200, .bg-gray-300, .hover\:bg-gray-100:hover) {
+  background-color: rgb(var(--surface-hover));
+}
+
+:where(:root[data-theme="dark"]) :is(.border-gray-50, .border-gray-100, .border-gray-200, .border-gray-300),
+:where(:root[data-theme="dark"]) .hover\:border-gray-100:hover,
+:root[data-theme="dark"] .divide-gray-200 > :not([hidden]) ~ :not([hidden]) {
+  border-color: var(--border);
+}
+
+:root[data-theme="dark"] :is(.text-black, .text-gray-900, .text-gray-700) {
+  color: var(--foreground);
+}
+
+:root[data-theme="dark"] :is(.text-gray-400, .text-gray-500, .text-gray-600, .hover\:text-gray-600:hover, .article-richtext figcaption, .article-richtext caption),
+:root[data-theme="dark"] :is(input, textarea)::placeholder {
+  color: rgb(var(--color-muted));
+}
+
+:where(:root[data-theme="dark"]) :is(input, textarea, select):is(.border-gray-200, .border-gray-300):not(:focus) {
+  border-color: var(--form-border);
+}
+
+:root[data-theme="dark"] details.border-border {
+  border-color: var(--form-border);
+}
+
+:root[data-theme="dark"] :is(.bg-primary, .hover\:bg-primary:hover, .hover\:bg-primary\/90:hover, .bg-secondary) {
+  background-color: rgb(var(--primary-fill));
+}
+
+:root[data-theme="dark"] :is(.bg-accent, .bg-accent\/90) {
+  background-color: rgb(var(--accent-fill));
+}
+
+:root[data-theme="dark"] :is(.bg-accent-dark, .hover\:bg-accent-dark:hover) {
+  background-color: rgb(var(--accent-fill-hover));
+}
+
+:root[data-theme="dark"] :is(.bg-red-50, .bg-red-50\/30) {
+  background-color: rgb(var(--error-surface));
+}
+
+:root[data-theme="dark"] :is(.text-red-500, .text-red-600, .text-red-700) {
+  color: var(--error-text);
+}
+
+:where(:root[data-theme="dark"]) :is(.border-red-100, .border-red-200, .border-red-300):not(:focus) {
+  border-color: var(--error-border);
+}
+
+:root[data-theme="dark"] textarea.quick-enquiry-invalid {
+  border-color: var(--error-text);
+}
+
+:root[data-theme="dark"] .blog-search:focus {
+  --tw-ring-color: rgb(var(--color-accent));
+}
+
+:root[data-theme="dark"] .muted-in-dark {
+  color: rgb(var(--color-muted));
+  opacity: 1;
+}
+
+:root[data-theme="dark"] .foreground-in-dark {
+  color: var(--foreground);
+}
+
+:root[data-theme="dark"] .resource-table tbody tr:nth-child(odd) {
+  background-color: rgb(var(--surface));
+}
+
+:root[data-theme="dark"] .resource-table tbody tr:nth-child(even) {
+  background-color: rgb(var(--color-light));
+}
+
+:root[data-theme="dark"] .home-stats-label {
+  filter: url(#home-stats-label-tint);
+  opacity: 1;
+}
+
+:root[data-theme="dark"] .home-rating-stars {
+  filter: url(#home-rating-stars-tint);
+}
+
+:root[data-theme="dark"] .service-card-icon {
+  filter: url(#service-card-icon-tint);
+}
+
+:root[data-theme="dark"] .cta-arrow {
+  filter: none;
+}
+
+:root[data-theme="dark"] .brand-wordmark {
+  filter: brightness(0) invert(1);
+}
+
+:root[data-theme="dark"] footer :is(.text-white\/40, .text-white\/50) {
+  color: rgb(255 255 255 / 0.65);
+}
+
+:root[data-theme="dark"] .hero-video {
+  opacity: 0.25;
+}
+
+:root[data-theme="dark"] .theme-moon {
+  display: none;
+}
+
+:root[data-theme="dark"] .theme-sun {
+  display: block;
 }
 
 @layer utilities {
@@ -150,7 +315,7 @@ body {
 .article-richtext h3,
 .article-richtext h4 {
   font-family: var(--font-mona-sans), sans-serif;
-  color: #3c2a98;
+  color: rgb(var(--color-primary));
   font-weight: 600;
   scroll-margin-top: 6rem;
 }
@@ -193,31 +358,31 @@ body {
 }
 
 .article-richtext a {
-  color: #00a658;
+  color: rgb(var(--color-accent));
   font-weight: 500;
   text-decoration: underline;
   text-underline-offset: 2px;
 }
 
 .article-richtext a:hover {
-  color: #008a48;
+  color: rgb(var(--color-accent-dark));
 }
 
 .article-richtext strong {
-  color: #3c2a98;
+  color: rgb(var(--color-primary));
   font-weight: 600;
 }
 
 .article-richtext blockquote {
   margin: 1.5rem 0;
   padding: 0.5rem 0 0.5rem 1.25rem;
-  border-left: 4px solid #00a658;
+  border-left: 4px solid rgb(var(--color-accent));
   font-style: italic;
-  color: #3c2a98;
+  color: rgb(var(--color-primary));
 }
 
 .article-richtext code {
-  background: #f9f8f6;
+  background: rgb(var(--color-light));
   border-radius: 0.25rem;
   padding: 0.125rem 0.375rem;
   font-size: 0.9em;
@@ -226,7 +391,7 @@ body {
 .article-richtext hr {
   margin: 2rem 0;
   border: 0;
-  border-top: 1px solid #e5e7eb;
+  border-top: 1px solid var(--border, #e5e7eb);
 }
 
 /* Real HTML tables (never images of tables) so dosage and comparison data
@@ -244,15 +409,15 @@ body {
 
 .article-richtext th,
 .article-richtext td {
-  border: 1px solid #e5e7eb;
+  border: 1px solid var(--border, #e5e7eb);
   padding: 0.625rem 0.875rem;
   text-align: left;
   vertical-align: top;
 }
 
 .article-richtext th {
-  background: #f9f8f6;
-  color: #3c2a98;
+  background: rgb(var(--color-light));
+  color: rgb(var(--color-primary));
   font-weight: 600;
 }
 

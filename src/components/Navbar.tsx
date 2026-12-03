@@ -85,6 +85,31 @@ function ChevronDown({ className = "" }: { className?: string }) {
   );
 }
 
+function ThemeToggle({ isDark, onToggle, showLabel = false }: {
+  isDark: boolean;
+  onToggle: () => void;
+  showLabel?: boolean;
+}) {
+  return (
+    <button
+      type="button"
+      aria-label="Dark mode"
+      aria-pressed={isDark}
+      onClick={onToggle}
+      className={`inline-flex items-center gap-2 rounded-full text-sm font-medium text-primary transition-colors hover:bg-light hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent ${showLabel ? "px-3 py-2" : "p-2"}`}
+    >
+      <svg className="theme-moon h-5 w-5" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M20.9 13.35A9 9 0 0 1 10.65 3.1 9 9 0 1 0 20.9 13.35Z" />
+      </svg>
+      <svg className="theme-sun hidden h-5 w-5" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round">
+        <circle cx="12" cy="12" r="4" />
+        <path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4m0-14.2-1.4 1.4M6.3 17.7l-1.4 1.4" />
+      </svg>
+      {showLabel && <span>Dark mode</span>}
+    </button>
+  );
+}
+
 /* ── Desktop dropdown panel ──────────────────────────────────────────── */
 function DesktopDropdown({ data, open }: { data: DropdownData; open: boolean }) {
   return (
@@ -97,7 +122,7 @@ function DesktopDropdown({ data, open }: { data: DropdownData; open: boolean }) 
         <div className="grid grid-cols-2 gap-8">
           {data.sections.map((section) => (
             <div key={section.heading}>
-              <p className="text-[11px] font-semibold uppercase tracking-widest text-secondary/60 mb-3">
+              <p className="muted-in-dark text-[11px] font-semibold uppercase tracking-widest text-secondary/60 mb-3">
                 {section.heading}
               </p>
               <div className="flex flex-col gap-1">
@@ -185,8 +210,13 @@ export default function Navbar({
   const [hidden, setHidden] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
   const [mobileAccordion, setMobileAccordion] = useState<string | null>(null);
+  const [isDark, setIsDark] = useState(false);
   const lastScrollY = useRef(0);
   const hoverTimeout = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  useEffect(() => {
+    setIsDark(document.documentElement.dataset.theme === "dark");
+  }, []);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -230,6 +260,19 @@ export default function Navbar({
     setActiveDropdown(null);
   }
 
+  function toggleTheme() {
+    const root = document.documentElement;
+    const theme = root.dataset.theme === "dark" ? "light" : "dark";
+    root.dataset.theme = theme;
+    setIsDark(theme === "dark");
+
+    try {
+      localStorage.setItem("theme", theme);
+    } catch {
+      // The theme still applies for the current visit.
+    }
+  }
+
   const closeMobile = () => {
     setMobileOpen(false);
     setMobileAccordion(null);
@@ -241,16 +284,16 @@ export default function Navbar({
         hidden ? "-translate-y-full" : "translate-y-0"
       }`}
     >
-      <div className="max-w-container mx-auto flex items-center justify-between px-6 py-4 lg:px-10 relative">
+      <div className="max-w-container mx-auto flex items-center justify-between gap-2 px-6 py-4 xl:px-10 relative">
         {/* Logo */}
-        <Link href="/" className="flex-shrink-0 flex items-center gap-2">
+        <Link href="/" className="brand-logo flex min-w-0 shrink-0 items-center gap-2 max-sm:shrink">
           <Image
             src="https://atjtpw4vvodv5rtp.public.blob.vercel-storage.com/Vasudev/Vasudev_Chemo_Pharma_LOGO.png"
             alt=""
             width={50}
             height={50}
             unoptimized
-            className="h-11 w-auto"
+            className="h-11 w-auto min-w-0 object-contain"
           />
           <Image
             src="https://atjtpw4vvodv5rtp.public.blob.vercel-storage.com/Vasudev/Vasudev_Chemo_Pharma_Name.png"
@@ -258,12 +301,12 @@ export default function Navbar({
             width={220}
             height={50}
             unoptimized
-            className="h-10 w-auto"
+            className="brand-wordmark h-10 w-auto min-w-0 object-contain"
           />
         </Link>
 
         {/* Desktop Nav */}
-        <div className="hidden lg:flex items-center gap-6 absolute left-1/2 -translate-x-1/2">
+        <div className="hidden lg:flex items-center gap-3 xl:gap-6 absolute left-1/2 -translate-x-1/2">
           {/* Home */}
           <Link
             href="/"
@@ -319,12 +362,13 @@ export default function Navbar({
           </Link>
         </div>
 
-        {/* Translation Widget and CTA */}
-        <div className="hidden lg:flex items-center gap-4 absolute right-6 lg:right-10">
+        {/* Header actions */}
+        <div className="hidden lg:flex items-center xl:gap-4 absolute right-6 xl:right-10">
           <GoogleTranslate />
+          <ThemeToggle isDark={isDark} onToggle={toggleTheme} />
           <Link
             href="/contact"
-            className="flex items-center gap-2 bg-accent hover:bg-accent-dark transition-colors text-white text-sm font-medium px-6 py-3 rounded-full"
+            className="flex items-center gap-2 bg-accent hover:bg-accent-dark transition-colors text-white text-sm font-medium px-3 xl:px-6 py-3 rounded-full"
             onMouseEnter={closeDropdown}
           >
             <span>Get a quote</span>
@@ -332,17 +376,17 @@ export default function Navbar({
         </div>
 
         {/* Mobile controls */}
-        <div className="lg:hidden flex items-center gap-1">
+        <div className="lg:hidden flex shrink-0 items-center gap-1">
           <GoogleTranslate />
           <button
-            className="flex flex-col gap-1.5 p-2"
+            className="flex flex-col gap-1.5 p-2 text-primary"
             onClick={() => setMobileOpen(!mobileOpen)}
             aria-label="Toggle menu"
             aria-expanded={mobileOpen}
           >
-            <span className={`w-6 h-0.5 bg-primary transition-transform ${mobileOpen ? "rotate-45 translate-y-2" : ""}`} />
-            <span className={`w-6 h-0.5 bg-primary transition-opacity ${mobileOpen ? "opacity-0" : ""}`} />
-            <span className={`w-6 h-0.5 bg-primary transition-transform ${mobileOpen ? "-rotate-45 -translate-y-2" : ""}`} />
+            <span className={`w-6 h-0.5 bg-current transition-transform ${mobileOpen ? "rotate-45 translate-y-2" : ""}`} />
+            <span className={`w-6 h-0.5 bg-current transition-opacity ${mobileOpen ? "opacity-0" : ""}`} />
+            <span className={`w-6 h-0.5 bg-current transition-transform ${mobileOpen ? "-rotate-45 -translate-y-2" : ""}`} />
           </button>
         </div>
       </div>
@@ -374,13 +418,16 @@ export default function Navbar({
           <Link href="/contact" className="block py-3 text-sm font-medium text-primary hover:text-accent" onClick={closeMobile}>
             Contact
           </Link>
-          <Link
-            href="/contact"
-            className="inline-flex items-center gap-2 mt-2 bg-accent text-white text-sm font-medium px-6 py-3 rounded-full"
-            onClick={closeMobile}
-          >
-            <span>Get a quote</span>
-          </Link>
+          <div className="mt-2 flex flex-wrap items-center gap-3">
+            <Link
+              href="/contact"
+              className="inline-flex items-center gap-2 bg-accent text-white text-sm font-medium px-6 py-3 rounded-full"
+              onClick={closeMobile}
+            >
+              <span>Get a quote</span>
+            </Link>
+            <ThemeToggle isDark={isDark} onToggle={toggleTheme} showLabel />
+          </div>
         </div>
       )}
     </nav>

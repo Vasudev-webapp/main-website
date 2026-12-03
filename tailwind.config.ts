@@ -9,19 +9,19 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        primary: "#3c2a98",
+        primary: "rgb(var(--color-primary) / <alpha-value>)",
         // primary color for headings and important text
-        secondary: "#3d4dda", 
+        secondary: "rgb(var(--color-secondary) / <alpha-value>)",
         // text color for paragraphs and descriptions
-        muted: "#F9F8F6",
+        muted: "rgb(var(--color-muted) / <alpha-value>)",
         // lighter text for labels and small text
-        accent: "#00a658",
+        accent: "rgb(var(--color-accent) / <alpha-value>)",
         // primary accent color for buttons and highlights
-        "accent-dark": "#008a48",
+        "accent-dark": "rgb(var(--color-accent-dark) / <alpha-value>)",
         // darker shade of accent for hover states
-        light: "#F9F8F6",
+        light: "rgb(var(--color-light) / <alpha-value>)",
         // light background color for cards and sections
-        dark: "#3c2a98",
+        dark: "rgb(var(--color-dark) / <alpha-value>)",
         // dark background color for contrast and emphasis
       },
       fontFamily: {

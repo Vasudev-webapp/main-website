@@ -40,7 +40,7 @@ export default function Button({
         alt=""
         width={16}
         height={12}
-        className={`transition-transform group-hover:translate-x-1 ${variant === "primary" || variant === "secondary" || variant === "dark" ? "invert" : ""}`}
+        className={`transition-transform group-hover:translate-x-1 ${variant === "outline" ? "" : "cta-arrow invert"}`}
       />
     </Link>
   );

@@ -190,7 +190,7 @@ export default async function ResourceArticlePage({
                   </div>
                   {section.table && (
                     <div className="mt-5 overflow-x-auto">
-                      <table className="w-full min-w-[480px] border-collapse overflow-hidden rounded-2xl border border-gray-200 text-sm">
+                      <table className="resource-table w-full min-w-[480px] border-collapse overflow-hidden rounded-2xl border border-gray-200 text-sm">
                         <caption className="mb-2 text-left text-xs font-semibold uppercase tracking-wide text-accent">
                           {section.table.caption}
                         </caption>

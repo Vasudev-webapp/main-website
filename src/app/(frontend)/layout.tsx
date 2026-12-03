@@ -203,8 +203,12 @@ export default async function FrontendLayout({
     .filter((section) => section.links.length > 1);
 
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
+        {/* This runs before paint without making the layout request-dependent. */}
+        {/* eslint-disable-next-line @next/next/no-sync-scripts */}
+        <script src="/theme-init.js" />
+
         {/* Favicon — local file so it shows before page loads */}
         <link rel="icon" href="/favicon.png" type="image/png" />
         <link rel="apple-touch-icon" href="/favicon.png" />

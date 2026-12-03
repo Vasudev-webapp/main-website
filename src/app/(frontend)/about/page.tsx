@@ -129,7 +129,7 @@ export default async function AboutPage() {
                 </div>
               </div>
               <div className="flex items-center">
-                <p className="font-heading text-h2 font-semibold text-primary opacity-20">
+                <p className="muted-in-dark font-heading text-h2 font-semibold text-primary opacity-20">
                   {startYear ? `SINCE ${startYear}` : "SINCE -"}
                 </p>
               </div>

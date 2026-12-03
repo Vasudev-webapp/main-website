@@ -74,7 +74,7 @@ export default async function Footer() {
         <div className="relative z-10 mb-8 w-fit">
           <Link
             href="/"
-            className="-mt-14 inline-flex items-center gap-4 rounded-2xl border border-gray-50 bg-white px-4 py-5 shadow-[0_8px_30px_rgb(0,0,0,0.12)]"
+            className="brand-logo -mt-14 inline-flex items-center gap-4 rounded-2xl border border-gray-50 bg-white px-4 py-5 shadow-[0_8px_30px_rgb(0,0,0,0.12)]"
           >
             <Image
               src="https://atjtpw4vvodv5rtp.public.blob.vercel-storage.com/Vasudev/Vasudev_Chemo_Pharma_LOGO.png"
@@ -90,7 +90,7 @@ export default async function Footer() {
               width={200}
               height={45}
               unoptimized
-              className="h-12 w-auto"
+              className="brand-wordmark h-12 w-auto"
             />
           </Link>
         </div>
