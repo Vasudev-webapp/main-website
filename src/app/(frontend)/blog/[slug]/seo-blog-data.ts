@@ -8,12 +8,14 @@ import { scs90ArticlesData } from "./scs-90-article-data";
 import { bkc50ArticlesData } from "./bkc-50-article-data";
 import { meaTriazine78ArticlesData } from "./mea-triazine-78-article-data";
 import { mmaTriazine45ArticlesData } from "./mma-triazine-45-article-data";
+import { meaTriazine30ArticlesData } from "./mea-triazine-30-article-data";
+import type { RenderableSection } from "@/lib/blog/article";
 
 /* ------------------------------------------------------------------ */
 /*  Blog data type (SEO-enriched)                                     */
 /* ------------------------------------------------------------------ */
 
-export type BlogSection = { heading: string; id: string; body: string };
+export type BlogSection = RenderableSection;
 
 export type BlogEntry = {
   title: string;
@@ -67,6 +69,7 @@ export const blogData: Record<string, BlogEntry> = {
   ...bkc50ArticlesData,
   ...meaTriazine78ArticlesData,
   ...mmaTriazine45ArticlesData,
+  ...meaTriazine30ArticlesData,
 
   /* ================================================================== */
   /*  Month 2 — SEO Content Blog Posts                                  */

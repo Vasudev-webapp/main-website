@@ -196,7 +196,7 @@ export default function QuickEnquiryModal() {
                   onChange={handleChange}
                   className={`${inputClass} resize-none ${
                     formData.requirement.trim().length > 0 && formData.requirement.trim().split(/\s+/).filter(Boolean).length < 10
-                      ? "quick-enquiry-invalid border-red-300 focus:border-red-400 bg-red-50/30"
+                      ? "border-red-300 focus:border-red-400 bg-red-50/30"
                       : ""
                   }`}
                   placeholder="Tell us what you are looking for..."

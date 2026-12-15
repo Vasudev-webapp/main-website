@@ -17,18 +17,6 @@ export default async function AboutSection() {
 
   return (
     <section id="about" className="py-12 lg:py-20">
-      <svg aria-hidden="true" focusable="false" width="0" height="0" className="absolute">
-        <defs>
-          <filter id="home-stats-label-tint">
-            <feFlood floodColor="rgb(var(--color-muted))" />
-            <feComposite in2="SourceAlpha" operator="in" />
-          </filter>
-          <filter id="home-rating-stars-tint">
-            <feFlood floodColor="rgb(var(--color-accent))" />
-            <feComposite in2="SourceAlpha" operator="in" />
-          </filter>
-        </defs>
-      </svg>
       <div className="max-w-container mx-auto px-6 lg:px-10">
         <SectionLabel>Who we are</SectionLabel>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
@@ -91,7 +79,7 @@ export default async function AboutSection() {
               alt="About Logo"
               width={120}
               height={16}
-              className="home-stats-label mb-6 opacity-40"
+              className="mb-6 opacity-40"
             />
             <h3 className="font-heading text-h2 font-semibold text-primary">
               15+
@@ -107,7 +95,7 @@ export default async function AboutSection() {
                 alt="Review Star"
                 width={95}
                 height={14}
-                className="home-rating-stars ml-2"
+                className="ml-2"
               />
             </div>
           </div>

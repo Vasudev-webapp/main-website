@@ -9,9 +9,11 @@ import { scs90BlogListItems } from "@/app/(frontend)/blog/[slug]/scs-90-article-
 import { bkc50BlogListItems } from "@/app/(frontend)/blog/[slug]/bkc-50-article-data";
 import { meaTriazine78BlogListItems } from "@/app/(frontend)/blog/[slug]/mea-triazine-78-article-data";
 import { mmaTriazine45BlogListItems } from "@/app/(frontend)/blog/[slug]/mma-triazine-45-article-data";
+import { meaTriazine30BlogListItems } from "@/app/(frontend)/blog/[slug]/mea-triazine-30-article-data";
 
 const initialBlogs = [
   ...[
+    ...meaTriazine30BlogListItems,
     ...scsVassol4090BlogListItems,
     ...vasclean4090BlogListItems,
     ...scs90BlogListItems,

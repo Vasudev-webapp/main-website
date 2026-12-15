@@ -9,6 +9,7 @@ import { scs90BlogListItems } from "./[slug]/scs-90-article-data";
 import { bkc50BlogListItems } from "./[slug]/bkc-50-article-data";
 import { meaTriazine78BlogListItems } from "./[slug]/mea-triazine-78-article-data";
 import { mmaTriazine45BlogListItems } from "./[slug]/mma-triazine-45-article-data";
+import { meaTriazine30BlogListItems } from "./[slug]/mea-triazine-30-article-data";
 import BlogPageClient from "./BlogPageClient";
 import {
   getAllBlogImageOverrides,
@@ -26,6 +27,7 @@ export const metadata: Metadata = applyPageMetaOverride("/blog", {
 });
 
 const blogs: BlogListItem[] = [
+  ...meaTriazine30BlogListItems,
   ...mmaTriazine45BlogListItems,
   ...meaTriazine78BlogListItems,
   ...bkc50BlogListItems,

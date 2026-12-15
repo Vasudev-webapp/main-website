@@ -149,7 +149,7 @@ export default async function ProductsSection() {
                 alt=""
                 width={16}
                 height={12}
-                className="cta-arrow invert"
+                className="invert"
               />
             </Link>
           </div>
