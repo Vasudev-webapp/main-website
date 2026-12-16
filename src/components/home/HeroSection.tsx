@@ -4,7 +4,7 @@ import { getSiteImages } from "@/lib/siteImages";
 
 export default async function HeroSection() {
   const siteImagesData = await getSiteImages();
-  const backgroundVideoUrl = siteImagesData.homePage?.heroSection?.backgroundVideoUrl || "/videos/herosection.mp4";
+  const backgroundVideoUrl = siteImagesData.homePage?.heroSection?.backgroundVideoUrl || "https://atjtpw4vvodv5rtp.public.blob.vercel-storage.com/Videos/herosection.mp4";
 
   return (
     <section className="home-hero relative isolate flex items-center overflow-hidden pb-16 pt-28 sm:pb-20 sm:pt-32">
