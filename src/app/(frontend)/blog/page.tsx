@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { applyPageMetaOverride } from "@/lib/seo/page-meta-overrides";
-import { hydrotropeBlogListItems } from "./[slug]/hydrotrope-articles-data";
+import { hydrotropeBlogListItems, sxsBlogListItems } from "./[slug]/hydrotrope-articles-data";
 import { triazineH2sBlogListItems } from "./[slug]/triazine-h2s-articles-data";
 import { nonTriazineH2sBlogListItems } from "./[slug]/non-triazine-h2s-articles-data";
 import { scsVassol4090BlogListItems } from "./[slug]/scs-vassol-40-90-article-data";
@@ -27,6 +27,7 @@ export const metadata: Metadata = applyPageMetaOverride("/blog", {
 });
 
 const blogs: BlogListItem[] = [
+  ...sxsBlogListItems,
   ...meaTriazine30BlogListItems,
   ...mmaTriazine45BlogListItems,
   ...meaTriazine78BlogListItems,

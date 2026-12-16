@@ -1,5 +1,5 @@
 import { brandArticlesData } from "./brand-articles-data";
-import { hydrotropeArticlesData } from "./hydrotrope-articles-data";
+import { hydrotropeArticlesData, sxsArticlesData } from "./hydrotrope-articles-data";
 import { triazineH2sArticlesData } from "./triazine-h2s-articles-data";
 import { nonTriazineH2sArticlesData } from "./non-triazine-h2s-articles-data";
 import { scsVassol4090ArticlesData } from "./scs-vassol-40-90-article-data";
@@ -70,6 +70,7 @@ export const blogData: Record<string, BlogEntry> = {
   ...meaTriazine78ArticlesData,
   ...mmaTriazine45ArticlesData,
   ...meaTriazine30ArticlesData,
+  ...sxsArticlesData,
 
   /* ================================================================== */
   /*  Month 2 — SEO Content Blog Posts                                  */

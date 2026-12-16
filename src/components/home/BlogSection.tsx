@@ -3,6 +3,7 @@ import Link from "next/link";
 import SectionLabel from "@/components/SectionLabel";
 import Button from "@/components/Button";
 import { getAllBlogImageOverrides } from "@/lib/blogs-payload";
+import { sxsBlogListItems } from "@/app/(frontend)/blog/[slug]/hydrotrope-articles-data";
 import { scsVassol4090BlogListItems } from "@/app/(frontend)/blog/[slug]/scs-vassol-40-90-article-data";
 import { vasclean4090BlogListItems } from "@/app/(frontend)/blog/[slug]/vasclean-40-90-article-data";
 import { scs90BlogListItems } from "@/app/(frontend)/blog/[slug]/scs-90-article-data";
@@ -13,6 +14,7 @@ import { meaTriazine30BlogListItems } from "@/app/(frontend)/blog/[slug]/mea-tri
 
 const initialBlogs = [
   ...[
+    ...sxsBlogListItems,
     ...meaTriazine30BlogListItems,
     ...scsVassol4090BlogListItems,
     ...vasclean4090BlogListItems,
