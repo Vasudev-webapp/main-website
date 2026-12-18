@@ -1311,7 +1311,7 @@ Monitoring: Regular wellhead H2S measurements (using Draeger tubes, online analy
     ],
     h1: "Disinfectants & Sanitizers — Benzalkonium Chloride (BKC) Manufacturer Direct",
     intro:
-      "Benzalkonium Chloride (BKC, ADBAC, CAS 8001-54-5) is the world's most widely used quaternary ammonium active substance in hospital surface disinfectants, food-contact sanitisers, swimming-pool algicides, cosmetic preservatives, and industrial cleaning concentrates. The US EPA's List N (Disinfectants for Use Against SARS-CoV-2) includes hundreds of BKC-based products. Vasudev Chemo Pharma manufactures BKC 50% and BKC 80% concentrate at our ISO 9001:2015, GMP, and Halal-certified facility in Gujarat, India — supplying disinfectant brands, sanitiser blenders, and EPA-registered formulators across 30+ countries.",
+      "Benzalkonium Chloride (BKC, ADBAC, CAS 8001-54-5) is the world's most widely used quaternary ammonium active substance in hospital surface disinfectants, food-contact sanitisers, swimming-pool algicides, cosmetic preservatives, and industrial cleaning concentrates. The US EPA's List N (Disinfectants for Use Against SARS-CoV-2) includes hundreds of BKC-based products. Vasudev Chemo Pharma manufactures BKC 50% and BKC 80% concentrate at our ISO 9001:2015, GMP, and Halal-certified facility in Gujarat, India — supplying disinfectant brands, sanitiser blenders, and EPA-registered formulators across 10+ countries.",
     sections: [
       {
         heading: "BKC: The Global Standard Disinfectant Active",
@@ -1364,7 +1364,7 @@ Strategic export markets: USA (EPA-registered formulators), UAE / Saudi Arabia (
       "Direct-from-manufacturer pricing — no Western IP brand premium",
       "ISO 9001:2015 + GMP + Halal certified facility in Gujarat, India",
       "Full COA, SDS, TDS, Halal certificate, GMP certificate with every shipment",
-      "Export to 30+ countries with FOB / CIF / CFR Incoterms",
+      "Export to 10+ countries with FOB / CIF / CFR Incoterms",
     ],
     relatedCountries: [
       { name: "USA", slug: "usa" },

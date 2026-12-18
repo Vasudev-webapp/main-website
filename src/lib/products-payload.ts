@@ -1,6 +1,7 @@
 import type { Product } from "./types";
 import { isRemovedProductSlug } from "./removed-products";
 import { MEA_TRIAZINE_IDENTITY, MEA_TRIAZINE_SLUG } from "./seo/mea-triazine-schema-data";
+import { PRODUCT_CATEGORY_OVERRIDES } from "./product-category-overrides";
 
 /**
  * Resolve the Payload instance lazily.
@@ -229,7 +230,7 @@ function toProduct(doc: any): Product {
     sku: doc.sku ?? "",
     formula: doc.formula ?? "",
     casNumber: doc.casNumber ?? "",
-    category: doc.category,
+    category: PRODUCT_CATEGORY_OVERRIDES[doc.slug] ?? doc.category,
     subcategory: doc.subcategory ?? "",
     metaTitle: doc.metaTitle ?? "",
     metaDescription: doc.metaDescription ?? "",
@@ -402,25 +403,11 @@ export async function getRelatedProducts(
   const cacheKey = `related:${category}:${currentSlug}:${limit}`;
 
   return loadWithCache(cacheKey, async () => {
-    const payload = await getPayload();
-    const result = await payload.find({
-      collection: "products",
-      where: {
-        and: [
-          { category: { equals: category } },
-          { slug: { not_equals: currentSlug } },
-          { status: { equals: "active" } },
-        ],
-      },
-      select: PRODUCT_SELECT_FIELDS,
-      limit: 100,
-      sort: "name",
-    });
-
-    return result.docs
-      .map(toProduct)
-      .filter((product) => !isRemovedProductSlug(product.slug))
-      .sort(sortByPriorityThenName)
+    // Filter after mapping so a CMS record with its former category is included
+    // in its corrected group and excluded from the old group's related products.
+    const products = await getAllProducts();
+    return products
+      .filter((product) => product.category === category && product.slug !== currentSlug)
       .slice(0, limit);
   });
 }

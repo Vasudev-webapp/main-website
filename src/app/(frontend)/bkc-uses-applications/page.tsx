@@ -320,7 +320,7 @@ export default function BKCUsesApplicationsPage() {
               Vasudev Chemo Pharma manufactures Benzalkonium Chloride 50% and 80% in Industrial / Technical,
               Cosmetic (CTFA-compliant), and Disinfectant grades from our ISO 9001:2015, GMP, and Halal certified
               facility in Gujarat, India. Direct supply to disinfectant brands, sanitiser blenders, cosmetic
-              preservation houses, water-treatment chemical companies, and pharmaceutical OEMs across 30+ countries.
+              preservation houses, water-treatment chemical companies, and pharmaceutical OEMs across 10+ countries.
             </p>
             <div className="flex flex-wrap gap-4 justify-center">
               <Button href="/contact" variant="primary">Request a Quote</Button>

@@ -8,7 +8,7 @@
 
     "https://wa.me/919898837713?text=Hello%2C%20I%20am%20interested%20in%20your%20products.";
 
-  var STORAGE_POPUP = "vcp_enquiry_popup_shown";
+  var STORAGE_POPUP = "quick-enquiry-seen";
 
   var STORAGE_MANUAL = "vcp_enquiry_manual";
 
@@ -37,6 +37,10 @@
   var lastFocus = null;
 
   var autoTimer = null;
+
+  var popupShownInMemory = false;
+
+  var autoDelayElapsed = false;
 
 
 
@@ -82,6 +86,10 @@
 
   function markPopupShown() {
 
+    popupShownInMemory = true;
+
+    stopAutoPopup();
+
     try {
 
       sessionStorage.setItem(STORAGE_POPUP, "1");
@@ -124,11 +132,12 @@
 
     try {
 
-      return sessionStorage.getItem(STORAGE_POPUP) === "1";
+      return popupShownInMemory || sessionStorage.getItem(STORAGE_POPUP) === "1" ||
+        sessionStorage.getItem("vcp_enquiry_popup_shown") === "1";
 
     } catch (e) {
 
-      return false;
+      return popupShownInMemory;
 
     }
 
@@ -506,44 +515,37 @@
 
 
 
-  // Auto popup: 15s once per session; skip if user already opened/submitted or on thank-you
-
-  if (
-
-    !isThankYouUrl() &&
-
-    !wasSubmitted() &&
-
-    !wasPopupShown() &&
-
-    !wasManual()
-
-  ) {
-
-    autoTimer = window.setTimeout(function () {
-
-      if (
-
-        wasManual() ||
-
-        wasPopupShown() ||
-
-        wasSubmitted() ||
-
-        document.body.classList.contains("is-thankyou")
-
-      ) {
-
-        return;
-
-      }
-
-      openModal({ manual: false });
-
-    }, 15000);
-
+  // Automatic enquiries share the main-site session flag and stay off the hero.
+  function stopAutoPopup() {
+    if (autoTimer) window.clearTimeout(autoTimer);
+    autoTimer = null;
+    window.removeEventListener("scroll", maybeAutoOpen);
+    window.removeEventListener("resize", maybeAutoOpen);
   }
 
+  function maybeAutoOpen() {
+    if (isThankYouUrl() || wasManual() || wasPopupShown() || wasSubmitted() ||
+        document.body.classList.contains("is-thankyou")) {
+      stopAutoPopup();
+      return;
+    }
+    var scrollableHeight = document.documentElement.scrollHeight - window.innerHeight;
+    var halfwayScrolled = scrollableHeight > 0 && window.scrollY >= scrollableHeight * 0.5;
+    if (!autoDelayElapsed && !halfwayScrolled) return;
+    var hero = document.querySelector(".hero");
+    if (hero && hero.getBoundingClientRect().bottom > 0) return;
+    openModal({ manual: false });
+  }
+
+  if (!isThankYouUrl() && !wasSubmitted() && !wasPopupShown() && !wasManual()) {
+    autoTimer = window.setTimeout(function () {
+      autoDelayElapsed = true;
+      maybeAutoOpen();
+    }, 20000);
+    window.addEventListener("scroll", maybeAutoOpen, { passive: true });
+    window.addEventListener("resize", maybeAutoOpen);
+    maybeAutoOpen();
+  }
 
 
   // WhatsApp tracking

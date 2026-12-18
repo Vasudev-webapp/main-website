@@ -112,7 +112,7 @@ export default function ServicesSection() {
                 <h3 className="font-heading text-h4 font-semibold text-primary mb-4">
                   {service.title}
                 </h3>
-                <p className="text-xs font-medium text-muted uppercase tracking-wider mb-3">
+                <p className="text-xs font-medium text-secondary uppercase tracking-wider mb-3">
                   Features
                 </p>
                 <div className="space-y-2">

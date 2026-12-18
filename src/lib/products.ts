@@ -1,6 +1,7 @@
 import { Product } from "./types";
 import { isRemovedProductSlug } from "./removed-products";
 import { MEA_TRIAZINE_IDENTITY } from "./seo/mea-triazine-schema-data";
+import { PRODUCT_CATEGORY_OVERRIDES } from "./product-category-overrides";
 
 /**
  * Product seed data for the Vasudev Chemo Pharma catalog.
@@ -1712,9 +1713,12 @@ const productCatalog: Product[] = [
   },
 ];
 
-export const products: Product[] = productCatalog.filter(
-  (product) => !isRemovedProductSlug(product.slug)
-);
+export const products: Product[] = productCatalog
+  .filter((product) => !isRemovedProductSlug(product.slug))
+  .map((product) => ({
+    ...product,
+    category: PRODUCT_CATEGORY_OVERRIDES[product.slug] ?? product.category,
+  }));
 
 /** Find a product by slug */
 export function getProductBySlug(slug: string): Product | undefined {

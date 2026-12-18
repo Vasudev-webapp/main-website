@@ -63,10 +63,10 @@ const website = {
 export const meaTriazine30ArticlesData: Record<string, BlogEntry> = {
   "mea-triazine-30-h2s-scavenger": {
     title:
-      "MEA Triazine 30% H2S Scavenger: Effective Hydrogen Sulphide Control for Oil & Gas Operations",
-    metaTitle: "MEA Triazine 30% H2S Scavenger for Oil & Gas Operations",
+      "MEA Triazine 78% H2S Scavenger: Effective Hydrogen Sulphide Control for Oil & Gas Operations",
+    metaTitle: "MEA Triazine 78% H2S Scavenger for Oil & Gas Operations",
     metaDescription:
-      "Explore how MEA Triazine 30% H2S Scavenger helps control hydrogen sulphide in oilfield operations, gas processing facilities, and industrial gas treatment.",
+      "Explore how MEA Triazine 78% H2S Scavenger helps control hydrogen sulphide in oilfield operations, gas processing facilities, and industrial gas treatment.",
     date: "Dec 15, 2026",
     lastUpdated: "Dec 15, 2026",
     category: "H2S Scavengers",
@@ -75,24 +75,24 @@ export const meaTriazine30ArticlesData: Record<string, BlogEntry> = {
     imageAlt: "Oil and gas facilities for hydrogen sulphide treatment applications",
     excerpt: [
       "In the oil and gas industry, effective hydrogen sulphide (H₂S) removal is essential for maintaining safer, more reliable, and efficient industrial operations. Hydrogen sulphide is a naturally occurring toxic and corrosive gas that can create significant challenges during gas processing, oilfield operations, and industrial treatment processes.",
-      "Vasudev Chemo Pharma introduces MEA Triazine 30% H2S Scavenger, a chemical solution designed for hydrogen sulphide scavenging applications across the oil and gas sector.",
+      "Vasudev Chemo Pharma introduces MEA Triazine 78% H2S Scavenger, a chemical solution designed for hydrogen sulphide scavenging applications across the oil and gas sector.",
     ].join("\n\n"),
     author: "Vasudev Chemo Pharma",
     authorCredentials: "",
     sections: [
       {
-        heading: "What is MEA Triazine 30% H2S Scavenger?",
+        heading: "What is MEA Triazine 78% H2S Scavenger?",
         id: "what-is-mea-triazine-30",
         body: body(
-          paragraph(text("MEA Triazine 30% H2S Scavenger is a chemical formulation used to remove hydrogen sulphide (H₂S) from gas and hydrocarbon streams. MEA Triazine-based scavengers are widely used in oilfield and gas treatment applications to help control H₂S levels and support operational safety.")),
+          paragraph(text("MEA Triazine 78% H2S Scavenger is a chemical formulation used to remove hydrogen sulphide (H₂S) from gas and hydrocarbon streams. MEA Triazine-based scavengers are widely used in oilfield and gas treatment applications to help control H₂S levels and support operational safety.")),
           paragraph(text("By helping reduce hydrogen sulphide content in treated streams, this solution supports effective gas treatment processes and helps address challenges associated with H₂S exposure and corrosion in industrial environments.")),
         ),
       },
       {
-        heading: "Key Applications and Benefits of MEA Triazine 30% H2S Scavenger",
+        heading: "Key Applications and Benefits of MEA Triazine 78% H2S Scavenger",
         id: "key-applications-and-benefits",
         body: body(
-          paragraph(text("MEA Triazine 30% H2S Scavenger is suitable for various industrial applications where hydrogen sulphide control is required.")),
+          paragraph(text("MEA Triazine 78% H2S Scavenger is suitable for various industrial applications where hydrogen sulphide control is required.")),
           numberedPoint(
             "1. Effective Hydrogen Sulphide (H₂S) Control",
             "Designed for H₂S scavenging applications, MEA Triazine helps reduce hydrogen sulphide content in suitable gas and hydrocarbon streams.",
@@ -129,13 +129,13 @@ export const meaTriazine30ArticlesData: Record<string, BlogEntry> = {
         ),
       },
       {
-        heading: "Explore MEA Triazine 30% H2S Scavenger",
+        heading: "Explore MEA Triazine 78% H2S Scavenger",
         id: "explore-mea-triazine-30",
         body: body(
           paragraph(text("Looking for an effective chemical solution for hydrogen sulphide control in oil and gas operations?")),
           paragraph(
             text("Connect with Vasudev Chemo Pharma to learn more about our "),
-            text("MEA Triazine 30% H2S Scavenger", true),
+            text("MEA Triazine 78% H2S Scavenger", true),
             text(" and its suitability for your industrial requirements."),
           ),
           paragraph(text("Contact Us for Product Enquiries and Business Opportunities:", true)),

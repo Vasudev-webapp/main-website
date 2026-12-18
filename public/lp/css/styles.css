@@ -1402,8 +1402,10 @@ textarea {
 
 /* —— Modal —— */
 .modal {
+  --enquiry-bottom: max(6.5rem, var(--cookie-banner-height, 0px));
   position: fixed;
   inset: 0;
+  bottom: var(--enquiry-bottom);
   z-index: 1200;
   display: none;
   align-items: center;
@@ -1425,7 +1427,7 @@ textarea {
 .modal__dialog {
   position: relative;
   width: min(100%, 560px);
-  max-height: min(92vh, 860px);
+  max-height: min(calc(100vh - var(--enquiry-bottom) - 2rem), 860px);
   overflow: auto;
   background: #fff;
   border-radius: var(--radius-lg);
@@ -1542,6 +1544,10 @@ body.modal-open {
 }
 
 @media (max-width: 640px) {
+  .modal {
+    --enquiry-bottom: max(10.5rem, var(--cookie-banner-height, 0px));
+  }
+
   .wa-float {
     bottom: max(5.5rem, calc(env(safe-area-inset-bottom) + 4.5rem));
   }

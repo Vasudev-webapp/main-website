@@ -626,18 +626,18 @@ const website = {
 export const sxsArticlesData: Record<string, BlogEntry> = {
   "sodium-xylene-sulfonate-sxs-detergent-home-care": {
     title:
-      "Sodium Xylene Sulfhonate (SXS): A Versatile Hydrotrope for Detergent and Home Care Formulations",
-    metaTitle: "Sodium Xylene Sulfhonate (SXS) for Detergents and Home Care",
+      "Sodium Xylene Sulfonate (SXS): A Versatile Hydrotrope for Detergent and Home Care Formulations",
+    metaTitle: "Sodium Xylene Sulfonate (SXS) for Detergents and Home Care",
     metaDescription:
-      "Learn how Sodium Xylene Sulfhonate (SXS) supports solubility, ingredient compatibility, and formulation stability in detergents and home care products.",
+      "Learn how Sodium Xylene Sulfonate (SXS) supports solubility, ingredient compatibility, and formulation stability in detergents and home care products.",
     date: "Dec 16, 2026",
     lastUpdated: "Dec 16, 2026",
     category: "Specialty Chemicals",
     image:
       "https://atjtpw4vvodv5rtp.public.blob.vercel-storage.com/Blogs/sodium-xylene-sulfonate.png",
-    imageAlt: "Sodium Xylene Sulfhonate (SXS) for detergent and home care formulations",
+    imageAlt: "Sodium Xylene Sulfonate (SXS) for detergent and home care formulations",
     excerpt:
-      "Sodium Xylene Sulfhonate (SXS) helps improve ingredient solubility and stability in detergents and home care products.",
+      "Sodium Xylene Sulfonate (SXS) helps improve ingredient solubility and stability in detergents and home care products.",
     author: AUTHOR.name,
     authorCredentials: AUTHOR.creds,
     sections: [
@@ -648,7 +648,7 @@ export const sxsArticlesData: Record<string, BlogEntry> = {
         body: body(
           paragraph(text("In today's growing cleaning and home care industry, selecting the right chemical ingredients plays an important role in developing effective, stable, and high-quality cleaning products. From laundry detergents to dishwashing liquids, manufacturers require specialised ingredients that help improve formulation performance and product consistency.")),
           paragraph(
-            text("Sodium Xylene Sulfhonate (SXS)", true),
+            text("Sodium Xylene Sulfonate (SXS)", true),
             text(", commonly known as Sodium Xylene Sulfonate, is a widely used hydrotrope in detergent, cleaning, and home care formulations. It helps improve the solubility and compatibility of different ingredients, supporting the development of stable and efficient cleaning products."),
           ),
           paragraph(
@@ -659,19 +659,19 @@ export const sxsArticlesData: Record<string, BlogEntry> = {
         ),
       },
       {
-        heading: "What is Sodium Xylene Sulfhonate (SXS)?",
+        heading: "What is Sodium Xylene Sulfonate (SXS)?",
         id: "what-is-sodium-xylene-sulfhonate",
         body: body(
-          paragraph(text("Sodium Xylene Sulfhonate (SXS) is an anionic hydrotrope commonly used in liquid detergent and cleaning formulations. Its primary function is to improve the solubility of certain ingredients and help maintain formulation stability.")),
+          paragraph(text("Sodium Xylene Sulfonate (SXS) is an anionic hydrotrope commonly used in liquid detergent and cleaning formulations. Its primary function is to improve the solubility of certain ingredients and help maintain formulation stability.")),
           paragraph(text("In cleaning products containing surfactants and other formulation components, SXS helps reduce formulation challenges such as ingredient separation and compatibility issues. It also supports the development of liquid cleaning products with consistent appearance and performance.")),
           paragraph(text("Due to these properties, Sodium Xylene Sulfonate is an important ingredient in various household and industrial cleaning formulations.")),
         ),
       },
       {
-        heading: "Key Applications of Sodium Xylene Sulfhonate",
+        heading: "Key Applications of Sodium Xylene Sulfonate",
         id: "key-applications-of-sodium-xylene-sulfhonate",
         body: body(
-          paragraph(text("Sodium Xylene Sulfhonate offers multiple formulation benefits across different cleaning and home care applications.")),
+          paragraph(text("Sodium Xylene Sulfonate offers multiple formulation benefits across different cleaning and home care applications.")),
           numberedPoint(
             "1. Laundry Detergents",
             "SXS is widely used in liquid laundry detergent formulations to improve ingredient compatibility and support formulation stability. It helps manufacturers develop consistent liquid detergent products.",
@@ -690,7 +690,7 @@ export const sxsArticlesData: Record<string, BlogEntry> = {
           ),
           numberedPoint(
             "5. Improved Formulation Stability",
-            "One of the major advantages of Sodium Xylene Sulfhonate is its ability to support formulation stability by helping solubilise certain ingredients and minimise compatibility-related formulation issues.",
+            "One of the major advantages of Sodium Xylene Sulfonate is its ability to support formulation stability by helping solubilise certain ingredients and minimise compatibility-related formulation issues.",
           ),
           numberedPoint(
             "6. Efficient Cleaning Formulations",
@@ -699,11 +699,11 @@ export const sxsArticlesData: Record<string, BlogEntry> = {
         ),
       },
       {
-        heading: "Why is Sodium Xylene Sulfhonate Important in the Detergent Industry?",
+        heading: "Why is Sodium Xylene Sulfonate Important in the Detergent Industry?",
         id: "sodium-xylene-sulfhonate-in-the-detergent-industry",
         body: body(
           paragraph(text("The detergent and home care industry continuously demands products that deliver consistent quality, reliable performance, and formulation stability.")),
-          paragraph(text("Sodium Xylene Sulfhonate plays an important role in meeting these formulation requirements. Its hydrotropic properties make it useful in liquid cleaning products where ingredient solubility and compatibility are essential.")),
+          paragraph(text("Sodium Xylene Sulfonate plays an important role in meeting these formulation requirements. Its hydrotropic properties make it useful in liquid cleaning products where ingredient solubility and compatibility are essential.")),
           paragraph(text("For detergent manufacturers, incorporating suitable hydrotropes such as SXS can help simplify formulation development and support the production of high-quality cleaning solutions.")),
         ),
       },
@@ -726,7 +726,7 @@ export const sxsArticlesData: Record<string, BlogEntry> = {
         body: body(
           paragraph(
             text("Looking for "),
-            text("Sodium Xylene Sulfhonate (SXS)", true),
+            text("Sodium Xylene Sulfonate (SXS)", true),
             text(" for your detergent or home care formulations?"),
           ),
           paragraph(text("Connect with Vasudev Chemo Pharma to learn more about our chemical solutions and discuss your industrial requirements.")),

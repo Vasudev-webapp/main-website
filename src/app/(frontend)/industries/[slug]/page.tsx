@@ -729,7 +729,7 @@ Quaternary ammonium compounds (QACs) — specifically Benzalkonium Chloride (BKC
 
 Unlike alcohol-based disinfectants that flash off in seconds, BKC leaves a residual antimicrobial film on the surface that continues to disinfect after the wet contact period — particularly valuable in high-touch hospital surfaces (door handles, bed rails, IV poles, computer keyboards). Unlike chlorine bleach, BKC does not corrode metal, damage paint, bleach fabrics, or release toxic chlorine vapour.
 
-Vasudev Chemo Pharma supplies BKC 50% (the global formulation reference standard, equivalent to Lonza Bardac® 22 and Stepan BTC® 824) and BKC 80% concentrate (the export-economical grade, equivalent to Lonza Bardac® 2280 and Stepan BTC® 8358) to disinfectant manufacturers, sanitiser blenders, and EPA-registered formulators across 30+ countries — including USA, UAE, Saudi Arabia, Brazil, Vietnam, Russia, and Egypt.`,
+Vasudev Chemo Pharma supplies BKC 50% (the global formulation reference standard, equivalent to Lonza Bardac® 22 and Stepan BTC® 824) and BKC 80% concentrate (the export-economical grade, equivalent to Lonza Bardac® 2280 and Stepan BTC® 8358) to disinfectant manufacturers, sanitiser blenders, and EPA-registered formulators across 10+ countries — including USA, UAE, Saudi Arabia, Brazil, Vietnam, Russia, and Egypt.`,
       },
       {
         heading: "Pharmaceutical Preservation Applications",

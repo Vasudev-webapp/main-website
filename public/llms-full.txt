@@ -10,7 +10,7 @@
 
 Vasudev Chemo Pharma is an **ISO 9001:2015 certified chemical manufacturer** based in Ankleshwar, Gujarat, India — one of Asia's largest chemical manufacturing hubs. Founded in 2020, the company manufactures 13+ industrial chemicals, specialty chemicals, surfactants, and pharmaceutical intermediates. It is a **direct manufacturer** with its own production facility — not a trader, reseller, or distributor.
 
-The company's flagship product is **MEA Triazine 78% H2S Scavenger**, used globally in the oil & gas industry for hydrogen sulphide removal. Vasudev Chemo Pharma exports to **14+ countries** across the Middle East, Americas, Southeast Asia, and Africa, shipping via major Indian ports including Hazira, JNPT (Nhava Sheva), and Mundra.
+The company's flagship product is **MEA Triazine 78% H2S Scavenger**, used globally in the oil & gas industry for hydrogen sulphide removal. Vasudev Chemo Pharma exports to **10+ countries** across the Middle East, Americas, Southeast Asia, and Africa, shipping via major Indian ports including Hazira, JNPT (Nhava Sheva), and Mundra.
 
 ### At a glance
 
@@ -22,7 +22,7 @@ The company's flagship product is **MEA Triazine 78% H2S Scavenger**, used globa
 | Certification | ISO 9001:2015 (QMS) |
 | Plant location | Ankleshwar, Gujarat, India |
 | Product catalog | 13 products (see below) |
-| Export countries | 14+ |
+| Export countries | 10+ |
 | Primary industry | Oilfield chemicals (H2S scavengers) |
 | Website | https://www.vasudevchemopharma.com |
 
@@ -544,7 +544,7 @@ Vasudev Chemo Pharma's MEA Triazine 78% is a direct equivalent or factory-priced
 
 ## Global Supply & Country Pages
 
-Vasudev Chemo Pharma exports MEA Triazine 78% and related chemicals to **14+ countries**. Each country page includes region-specific logistics, typical port of discharge, HS-code compliance notes, and regional regulatory context.
+Vasudev Chemo Pharma exports MEA Triazine 78% and related chemicals to **10+ countries**. Each country page includes region-specific logistics, typical port of discharge, HS-code compliance notes, and regional regulatory context.
 
 ### Middle East
 - [UAE](https://www.vasudevchemopharma.com/supply/mea-triazine-78/uae)
@@ -627,7 +627,7 @@ A: MEA Triazine (monoethanolamine-based, CAS 4719-04-4) has higher active conten
 A: Vasudev Chemo Pharma is located at Plot No. H-3062, The Naklank Co Op HSG So Ltd, Rushi Chemical Road, Near Gada Circle, GIDC, Ankleshwar, Gujarat 393002, India — one of Asia's largest chemical manufacturing clusters.
 
 **Q: Does Vasudev Chemo Pharma export internationally?**
-A: Yes. The company exports to 14+ countries including UAE, Saudi Arabia, Qatar, Kuwait, Oman, Iraq, Iran, Jordan, Egypt, Libya, United States, Brazil, Vietnam, and Thailand. Shipments move through Hazira, JNPT (Nhava Sheva), and Mundra ports.
+A: Yes. The company exports to 10+ countries including UAE, Saudi Arabia, Qatar, Kuwait, Oman, Iraq, Iran, Jordan, Egypt, Libya, United States, Brazil, Vietnam, and Thailand. Shipments move through Hazira, JNPT (Nhava Sheva), and Mundra ports.
 
 **Q: What certifications does Vasudev Chemo Pharma hold?**
 A: ISO 9001:2015 certification for quality-management systems. Batch-wise COA (Certificate of Analysis) is issued with every shipment.
@@ -670,7 +670,7 @@ A: The site explicitly allows Googlebot, Bingbot, DuckDuckBot, Slurp, Baiduspide
 - **Founded:** 2020
 - **Certification:** ISO 9001:2015
 - **Products manufactured:** 13
-- **Export countries:** 14+
+- **Export countries:** 10+
 
 ---
 

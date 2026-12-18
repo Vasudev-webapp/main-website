@@ -139,11 +139,6 @@ const SUPPLY_REGIONS: { heading: string; countries: Country[] }[] = [
   },
 ];
 
-const TOTAL_COUNTRIES = SUPPLY_REGIONS.reduce(
-  (sum, region) => sum + region.countries.length,
-  0
-);
-
 /** Derive a flag emoji from an ISO 3166-1 alpha-2 country code. */
 function flagEmoji(code: string): string {
   return String.fromCodePoint(
@@ -192,7 +187,7 @@ export default async function GlobalSupplySection() {
         <div className="text-center mb-14">
           <SectionLabel>We supply globally</SectionLabel>
           <h2 className="font-heading text-h2 font-semibold text-primary mt-4">
-            Our chemicals, delivered to {TOTAL_COUNTRIES}+ countries
+            Our chemicals, delivered to 10+ countries
           </h2>
           <p className="text-secondary text-base mt-4 max-w-2xl mx-auto">
             As a{" "}

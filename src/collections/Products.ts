@@ -1,5 +1,6 @@
 import type { CollectionConfig } from "payload";
 import { slugify } from "@/lib/slug";
+import { PRODUCT_CATEGORY_OVERRIDES } from "@/lib/product-category-overrides";
 
 /**
  * Make CMS edits to products appear on the frontend in real time (production
@@ -71,6 +72,8 @@ export const Products: CollectionConfig = {
               : "";
         if (sourceSlug) {
           next.slug = slugify(sourceSlug);
+          const category = PRODUCT_CATEGORY_OVERRIDES[next.slug as string];
+          if (category) next.category = category;
         }
 
         return next;

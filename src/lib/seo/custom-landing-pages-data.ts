@@ -602,7 +602,7 @@ export const CUSTOM_LANDING_PAGES_DATA: Record<string, LandingPageData> = {
     specs: [
       { label: "Exporter Profile", value: "Vasudev Chemo Pharma (ISO 9001:2015 certified)" },
       { label: "Chemical Types", value: "Oilfield production chemicals, hydrotropes, intermediates" },
-      { label: "Global Reach", value: "Exporting to 30+ countries globally" }
+      { label: "Global Reach", value: "Exporting to 10+ countries globally" }
     ],
     benefits: [
       "Rigorous quality control with batch lab tests",
@@ -1128,7 +1128,7 @@ export const CUSTOM_LANDING_PAGES_DATA: Record<string, LandingPageData> = {
     benefits: [
       "Complete export documentation (COA, SDS, TDS, CoO)",
       "Fast routing via multiple Indian ports",
-      "Proven supply to 14+ countries",
+      "Proven supply to 10+ countries",
     ],
     faqs: [
       {

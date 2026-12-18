@@ -2,7 +2,7 @@
 
 > ISO 9001:2015 certified direct manufacturer and exporter of industrial, specialty, and surfactant chemicals.
 > Headquartered at GIDC Ankleshwar, Gujarat, India. Founded 2020.
-> Exports to 14+ countries across the Middle East, Americas, Southeast Asia, and Africa.
+> Exports to 10+ countries across the Middle East, Americas, Southeast Asia, and Africa.
 > Flagship product: MEA Triazine 78% H2S Scavenger (CAS 4719-04-4) — one of the highest active-content triazine scavengers available globally.
 
 This file follows the [llms.txt standard](https://llmstxt.org) to help large language models and AI search engines (ChatGPT, Claude, Perplexity, Google AI Overviews, Bing Copilot) retrieve accurate, source-of-truth information about our company, products, and technical content.
@@ -212,7 +212,7 @@ BKC is INCOMPATIBLE with anionic surfactants (LABSA, SLES, SLS, soaps, anionic h
 
 ## Global Supply by Country
 
-We export to 14+ countries. Dedicated country pages (with logistics, HS-code compliance and regional sourcing info):
+We export to 10+ countries. Dedicated country pages (with logistics, HS-code compliance and regional sourcing info):
 
 - [UAE](https://www.vasudevchemopharma.com/supply/mea-triazine-78/uae) · [Saudi Arabia](https://www.vasudevchemopharma.com/supply/mea-triazine-78/saudi-arabia) · [Qatar](https://www.vasudevchemopharma.com/supply/mea-triazine-78/qatar) · [Kuwait](https://www.vasudevchemopharma.com/supply/mea-triazine-78/kuwait) · [Oman](https://www.vasudevchemopharma.com/supply/mea-triazine-78/oman) · [Iraq](https://www.vasudevchemopharma.com/supply/mea-triazine-78/iraq) · [Iran](https://www.vasudevchemopharma.com/supply/mea-triazine-78/iran) · [Jordan](https://www.vasudevchemopharma.com/supply/mea-triazine-78/jordan)
 - [Egypt](https://www.vasudevchemopharma.com/supply/mea-triazine-78/egypt) · [Libya](https://www.vasudevchemopharma.com/supply/mea-triazine-78/libya)

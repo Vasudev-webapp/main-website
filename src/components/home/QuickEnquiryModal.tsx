@@ -1,12 +1,13 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 
 const enquirySeenKey = "quick-enquiry-seen";
 let shownDuringAppSession = false;
 
 export default function QuickEnquiryModal() {
   const [isOpen, setIsOpen] = useState(false);
+  const dialogRef = useRef<HTMLDivElement>(null);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
   const [error, setError] = useState("");
@@ -19,21 +20,85 @@ export default function QuickEnquiryModal() {
   });
 
   useEffect(() => {
-    const timer = setTimeout(() => {
+    let delayElapsed = false;
+
+    const stopWatching = () => {
+      window.removeEventListener("scroll", maybeOpen);
+      window.removeEventListener("resize", maybeOpen);
+    };
+
+    const maybeOpen = () => {
       if (shownDuringAppSession) return;
 
       try {
-        if (localStorage.getItem(enquirySeenKey) === "1") return;
-        localStorage.setItem(enquirySeenKey, "1");
+        if (sessionStorage.getItem(enquirySeenKey) === "1" ||
+            sessionStorage.getItem("vcp_enquiry_popup_shown") === "1" ||
+            sessionStorage.getItem("vcp_enquiry_submitted") === "1") return;
       } catch {
         // Keep the in-memory flag when browser storage is unavailable.
       }
 
+      const scrollableHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const halfwayScrolled = scrollableHeight > 0 && window.scrollY >= scrollableHeight * 0.5;
+      if (!delayElapsed && !halfwayScrolled) return;
+
+      // A timed enquiry waits until the hero has left the viewport.
+      const hero = document.querySelector(".home-hero");
+      if (hero && hero.getBoundingClientRect().bottom > 0) return;
+
+      try {
+        sessionStorage.setItem(enquirySeenKey, "1");
+      } catch {
+        // The in-memory flag still prevents repeat displays during navigation.
+      }
       shownDuringAppSession = true;
+      stopWatching();
       setIsOpen(true);
-    }, 1500);
-    return () => clearTimeout(timer);
+    };
+
+    const timer = setTimeout(() => {
+      delayElapsed = true;
+      maybeOpen();
+    }, 20_000);
+    window.addEventListener("scroll", maybeOpen, { passive: true });
+    window.addEventListener("resize", maybeOpen);
+    maybeOpen();
+    return () => {
+      clearTimeout(timer);
+      stopWatching();
+    };
   }, []);
+
+  useEffect(() => {
+    if (!isOpen) return;
+    const previousFocus = document.activeElement instanceof HTMLElement
+      ? document.activeElement
+      : null;
+    const dialog = dialogRef.current;
+    dialog?.querySelector<HTMLButtonElement>("button")?.focus({ preventScroll: true });
+
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setIsOpen(false);
+      if (event.key !== "Tab" || !dialog) return;
+      const controls = dialog.querySelectorAll<HTMLElement>(
+        "button:not(:disabled), input, textarea, a[href], [tabindex='0']"
+      );
+      const first = controls[0];
+      const last = controls[controls.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last?.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first?.focus();
+      }
+    };
+    document.addEventListener("keydown", handleKeyDown);
+    return () => {
+      document.removeEventListener("keydown", handleKeyDown);
+      previousFocus?.focus({ preventScroll: true });
+    };
+  }, [isOpen]);
 
   const handleChange = (
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
@@ -92,8 +157,19 @@ export default function QuickEnquiryModal() {
   const labelClass = "text-sm text-primary font-medium block mb-2";
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-black/60 backdrop-blur-sm transition-opacity duration-300">
-      <div className="bg-white rounded-3xl shadow-xl border border-gray-100 w-full max-w-md max-h-[90vh] flex flex-col relative animate-in fade-in zoom-in duration-300">
+    <div
+      className="fixed inset-x-0 top-0 bottom-[max(6.5rem,var(--cookie-banner-height,0px))] z-50 flex items-center justify-center p-4 sm:p-6 bg-black/60 backdrop-blur-sm transition-opacity duration-300"
+      onClick={(event) => {
+        if (event.target === event.currentTarget) setIsOpen(false);
+      }}
+    >
+      <div
+        ref={dialogRef}
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="quick-enquiry-title"
+        className="bg-white rounded-3xl shadow-xl border border-gray-100 w-full max-w-md max-h-full flex flex-col relative animate-in fade-in zoom-in duration-300"
+      >
         
         {/* Close Button */}
         <button
@@ -107,9 +183,9 @@ export default function QuickEnquiryModal() {
         </button>
 
         {/* Scrollable Content */}
-        <div className="p-6 sm:p-8 overflow-y-auto">
+        <div className="p-6 sm:p-8 min-h-0 overflow-y-auto">
           <div className="mb-6">
-            <h2 className="font-heading text-2xl font-bold text-primary mb-2">Quick Enquiry</h2>
+            <h2 id="quick-enquiry-title" className="font-heading text-2xl font-bold text-primary mb-2">Quick Enquiry</h2>
             <p className="text-secondary text-sm pr-8">
               Please fill out all fields below for a fast response.
             </p>

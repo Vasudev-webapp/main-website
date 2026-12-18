@@ -311,7 +311,7 @@ Result: 62.5 kg BKC 80% + 37.5 kg DI water → 100 kg BKC 50%`}
             <p className="text-secondary mb-8 max-w-2xl mx-auto">
               Vasudev Chemo Pharma supplies Benzalkonium Chloride 50% and 80% direct from our ISO 9001:2015,
               GMP, and Halal certified facility in Gujarat, India — to disinfectant manufacturers, sanitiser
-              blenders, cosmetic preservation houses, and water-treatment chemical companies across 30+ countries.
+              blenders, cosmetic preservation houses, and water-treatment chemical companies across 10+ countries.
             </p>
             <div className="flex flex-wrap gap-4 justify-center">
               <Button href="/contact" variant="primary">

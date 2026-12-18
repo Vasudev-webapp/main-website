@@ -14,9 +14,9 @@ const products = [
   {
     title: "MMA Triazine 40%",
     image: "https://atjtpw4vvodv5rtp.public.blob.vercel-storage.com/Product_Section/MMA_Triazine_Vasudev_Chemo_Pharma.png",
-    material: "MONOMETHANOLAMINE TRIAZINE",
-    capability: "OIL FIELD CHEMICALS",
-    sizeRange: "CUSTOM GRADE & PACKAGING AVAILABLE",
+    material: "Monomethylamine Triazine",
+    capability: "Oil Field Chemicals",
+    sizeRange: "Custom Grade & Packaging Available",
   },
 ];
 
@@ -87,9 +87,9 @@ export default async function ProductsSection() {
                   />
                 </div>
               </div>
-              <div className="grid grid-cols-3 gap-4">
+              <div className="grid grid-cols-3 gap-4 [&>div]:min-w-0 [&_p]:[overflow-wrap:anywhere]">
                 <div>
-                  <p className="text-xs text-muted uppercase tracking-wider mb-1">
+                  <p className="text-xs text-secondary uppercase tracking-wider mb-1">
                     Material
                   </p>
                   <p className="text-sm text-primary font-medium">
@@ -97,7 +97,7 @@ export default async function ProductsSection() {
                   </p>
                 </div>
                 <div>
-                  <p className="text-xs text-muted uppercase tracking-wider mb-1">
+                  <p className="text-xs text-secondary uppercase tracking-wider mb-1">
                     Capability
                   </p>
                   <p className="text-sm text-primary font-medium">
@@ -105,7 +105,7 @@ export default async function ProductsSection() {
                   </p>
                 </div>
                 <div>
-                  <p className="text-xs text-muted uppercase tracking-wider mb-1">
+                  <p className="text-xs text-secondary uppercase tracking-wider mb-1">
                     Size Range
                   </p>
                   <p className="text-sm text-primary font-medium">
